@@ -1,3 +1,4 @@
+vstudy-bd5dde60
 # Hi there 👋, I'm Ajay Kumar
 
 ## AI Engineer | Full Stack Developer | Final Year CSE (AI) Student
@@ -67,6 +68,5 @@ https://linkedin.com/in/ajay-kumar-61791b295
 
 🐙 GitHub:
 https://github.com/Ajaykumarj07
-vstudy-bd5dde60
 ---
 ⭐ Always learning. Always building.
