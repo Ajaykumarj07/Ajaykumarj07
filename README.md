@@ -1,4 +1,3 @@
-vstudy-bd5dde60
 # Hi there 👋, I'm Ajay Kumar
 
 ## AI Engineer | Full Stack Developer | Final Year CSE (AI) Student
